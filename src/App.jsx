@@ -1,0 +1,26 @@
+import React from 'react'
+import { Route, Routes } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import Home from './pages/Home'
+import About from './pages/About'
+import User from './pages/Users'
+import UserDetails from './pages/UserDetails'
+import Users from './pages/Users'
+const App = () => {
+  return (
+    <div>
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/users" element={<Users />} />
+        <Route path="/users/:id" element={<UserDetails />} />
+
+
+      </Routes>
+    </div>
+  )
+}
+
+export default App
